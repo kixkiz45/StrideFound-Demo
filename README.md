@@ -1,29 +1,51 @@
-# StrideFound · Matching demo
+# StrideFound · Campus lost and found
 
-**[Try the interactive demo](https://kixkiz45.github.io/stridefound-demo/)** · [Original Pace University team project](https://github.com/kixkiz45/Stridefound) · [Matching rules](https://github.com/kixkiz45/Stridefound/blob/main/docs/matching/README.md)
+**[Open the interactive demo](https://kixkiz45.github.io/stridefound-demo/)** · [Original team project](https://github.com/kixkiz45/Stridefound) · [Matching rules](https://github.com/kixkiz45/Stridefound/blob/main/docs/matching/README.md)
 
 **Pace University Software Engineering Studio team** · Josephine Chan, Kissinger Kissi, Mostafa Omar, and Justin Tom
 
-Our team built StrideFound to help people find lost belongings on campus. Kissinger Kissi developed the matching feature and adapted it for this JavaScript demo using fictional reports.
+Our team built StrideFound to help people reunite lost belongings with their owners. Kissinger Kissi developed the matching feature and adapted the team's React interface for this browser demo.
 
-![A lost black wallet and three ranked reports with the leading match expanded](preview.jpg)
+## Sign in
 
-## Try the wallet example
+Enter a username or email below and use the shared demo password **CampusDemo7!**. These fictional accounts work only in this preview. Never enter a personal password or real contact information.
 
-The first result scores **86 out of 100**. Expand any card to see how the score breaks down.
+| Username | Email | Try this |
+| --- | --- | --- |
+| student | student@example.test | Open My Reports and choose Matches on the black wallet. |
+| faculty | faculty@example.test | Browse reports, post a found item or edit an existing report. |
+| admin | admin@example.test | Open Admin, filter by status and remove a report with a reason. |
 
-| Factor | Points | Why |
-| --- | ---: | --- |
-| Category | 30/30 | Both reports describe wallets. |
-| Description | 14/25 | The reports share three keywords after removing filler words. |
-| Color | 15/15 | Both are black. |
-| Date | 12/15 | The wallet was found a day later. |
-| Location | 15/15 | Both reports name the NYC Library. |
+![Demo sign-in page and sample accounts](screenshots/login.jpg)
 
-Change the date to September 11, 2026 to see the first score rise to 89. Switch categories to load a different example, or switch to **Found** to search lost reports. **Reset** restores the original comparison.
+## Walk through the app
 
-## Scope
+| Home | Browse |
+| --- | --- |
+| ![Home with actions to report and search](screenshots/home.jpg) | ![Search across campus reports](screenshots/browse.jpg) |
+| **Possible matches** | **Admin review** |
+| ![Ranked wallet matches with scores](screenshots/matches.jpg) | ![Moderator reviewing a report](screenshots/admin.jpg) |
 
-The demo ranks fictional reports from other users on the opposite side. It shows the five highest scores at or above 35. Ties favor closer dates, then newer reports. A match score measures similarity and cannot confirm ownership.
+The student's black wallet scores **86/100** against a found wallet. The category contributes 30 points, description 14, color 15, date 12 and location 15. Edit the lost date to September 11, 2026, then check the score again. It should rise to 89. Scores measure similarity and cannot prove ownership.
 
-The original application uses React and Spring Boot. This demo runs entirely in the browser with HTML, CSS and JavaScript. It has no login, database, live reports or submission service. To run offline, download and extract the ZIP and open `index.html`.
+To try a new account, use a fictional name, an unused address ending in `@example.test` and the shared demo password. Changes persist across logins in the same tab. **Reset demo** restores the original examples and signs you out.
+
+## How this version works
+
+The demo uses the original React screens, hash routing and a [JavaScript simulation](app/src/api/client.js) of the server. Login checks, roles, reports and matching run in the browser. The demonstration uses session storage and provides no secure access control or shared database. Real university accounts and live submissions are unsupported.
+
+The [original project](https://github.com/kixkiz45/Stridefound) uses a Spring Boot backend. The demo adds a working Mark resolved action and displays pickup information on found reports.
+
+## Develop locally
+
+With Node.js and npm installed, run these commands from the repository root.
+
+```sh
+cd app
+npm ci
+npm run dev
+```
+
+Use the local URL printed by Vite. To rebuild the static site, run `npm run build -- --base ./` in `app/` and copy the contents of `dist/` to the repository root. GitHub Pages serves the root.
+
+To run the browser checks with Chrome installed, run `npm install --no-save playwright` in `app/`, then `node check.cjs http://localhost:5173/` using the running Vite URL.

@@ -1,0 +1,89 @@
+:root {
+  --color-dark-blue: #002d72;
+  --color-gold: #ffb81c;
+  --color-medium-blue: #428acb;
+  --color-white: #ffffff;
+  --color-bg: #f4f6f8;
+  --color-light-blue: #e8f0fa;
+  --color-text: #243247;
+  --color-border: #8596ac;
+  --color-error-text: #a83232;
+  --color-error-bg: #fdeeee;
+  --color-success-bg: #eaf4ee;
+  --color-success-text: #1e6b3a;
+
+  font: 16px/145% system-ui, "Segoe UI", Roboto, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2 {
+  font-weight: 600;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 2.5rem 1rem;
+  flex: 1;
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  padding: 1.25rem 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--color-medium-blue);
+  outline-offset: 2px;
+}
+
+.btn--gold {
+  background-color: var(--color-gold);
+  color: var(--color-dark-blue);
+}
+
+.btn--blue {
+  background-color: var(--color-dark-blue);
+  color: var(--color-white);
+}
+
+.btn--outline {
+  background-color: var(--color-white);
+  color: var(--color-dark-blue);
+  border-color: var(--color-border);
+}
+.sandbox{text-align:center;background:#e7f0fc;padding:8px 12px;font-size:14px;color:#153863}
+.sandbox button{border:none;background:transparent;color:#002d72;text-decoration:underline;font:inherit;cursor:pointer}
+.login-grid{width:min(940px,100%);display:grid;grid-template-columns:1.13fr 1fr;align-self:flex-start;box-shadow:0 12px 42px #102d591a;border-radius:18px;overflow:hidden;background:white}
+.login-grid .auth-card{max-width:none;border:0;padding:clamp(22px,4vw,48px);align-self:center}
+.demo-guide{padding:clamp(22px,3vw,42px);background:#002d72;color:white;border-top:5px solid #ffb81c}
+.demo-guide h2{font-size:34px;letter-spacing:-1px;margin:18px 0;line-height:1.15}
+.demo-guide small:first-child{color:#ffcd59;font-weight:700;letter-spacing:1px;font-size:12px}
+.demo-guide table{width:100%;text-align:left;border-collapse:collapse;font-size:clamp(14px,1.5vw,16px)}
+.demo-guide td,.demo-guide th{padding:7px 0;border-bottom:1px solid #ffffff40}
+.pass{background:#ffffff17;padding:10px 14px;border-radius:6px}
+.pass strong{color:#ffd46d;letter-spacing:.4px;margin-left:8px}
+@media(max-width:760px){.login-grid{grid-template-columns:100%}.page{padding:16px 10px}.demo-guide{padding:16px}.demo-guide p{font-size:14px;margin:10px 0}.demo-guide h2{font-size:26px;margin:8px 0}.app-header{flex-wrap:wrap}.app-header .app-header__tab{padding:6px 9px;font-size:14px}.login-grid .auth-card{padding:18px}}
