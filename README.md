@@ -1,6 +1,6 @@
 # StrideFound · Campus lost and found
 
-**[Open the interactive demo](https://kixkiz45.github.io/StrideFound-Demo/)** · [Original team project](https://github.com/kixkiz45/Stridefound) · [Matching rules](https://github.com/kixkiz45/Stridefound/blob/main/docs/matching/README.md)
+**[Open the interactive demo](https://kixkiz45.github.io/stridefound-demo/)** · [Original team project](https://github.com/kixkiz45/Stridefound) · [Matching rules](https://github.com/kixkiz45/Stridefound/blob/main/docs/matching/README.md)
 
 **Pace University Software Engineering Studio team** · Josephine Chan, Kissinger Kissi, Mostafa Omar, and Justin Tom
 
