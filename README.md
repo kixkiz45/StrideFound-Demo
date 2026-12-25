@@ -2,7 +2,9 @@
 
 **[Try the interactive demo](https://kixkiz45.github.io/stridefound-demo/)** · [Original Pace University team project](https://github.com/kixkiz45/Stridefound) · [Matching rules](https://github.com/kixkiz45/Stridefound/blob/main/docs/matching/README.md)
 
-I built the matching feature for our Software Engineering Studio team project at Pace University. This browser demo recreates that part of the application in JavaScript with fictional campus reports.
+**Pace University Software Engineering Studio team** · Josephine Chan, Kissinger Kissi, Mostafa Omar, and Justin Tom
+
+Our team built StrideFound to help people find lost belongings on campus. Kissinger Kissi developed the matching feature and adapted it for this JavaScript demo using fictional reports.
 
 ![A lost black wallet and three ranked reports with the leading match expanded](preview.jpg)
 
